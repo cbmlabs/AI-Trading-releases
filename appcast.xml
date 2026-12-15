@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>更新</title>
+    <item>
+      <title>版本 1.0.12</title>
+      <pubDate>Tue, 15 Dec 2026 14:14:40 +0800</pubDate>
+      <description><![CDATA[<html><head><meta charset="utf-8"><style>body{background:#ffffff;color:#1a1a1a;font-family:'Microsoft JhengHei','Segoe UI',sans-serif;font-size:14px;margin:12px}h3{margin:0 0 8px}li{margin:3px 0}</style></head><body><h3>版本 1.0.12 更新內容</h3><ul><li>新增「損益對照」積木：把我的累積平倉損益（依歷史成交以先進先出配對，可扣手續費與期交稅）和台指期、S&amp;P 500 期貨的累積報酬率放在同一張圖上比較</li><li>登入後如果有新版程式，會提醒一次（只提醒，不會自動下載或安裝），按「前往更新」會開啟「設定 → 關於程式」</li></ul></body></html>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/cbmlabs/AI-Trading-releases/main/TxPanel-Setup-1.0.12.exe" sparkle:version="1.0.12" sparkle:os="windows" length="18676784" type="application/octet-stream" sparkle:edSignature="TnxWgPaPsvI9griOgcm6LCb4QlqVQSoXSJ59GolrZG3cXn4hnlWYbbMsXfywXSksr2iibtJrKsP/7+ckPn2hDg==" />
+    </item>
+  </channel>
+</rss>
